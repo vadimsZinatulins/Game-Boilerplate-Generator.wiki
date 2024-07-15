@@ -1,10 +1,9 @@
-# Installation
-## Requirements
+# Requirements
 Make sure you have the following tools installed:
 - C++ Compiler
 - CMake
 - Git
-## Build
+# Build
 Using `git` fetch the project with the following command and then `cd` into fetched directory:
 ```bash
 git clone https://github.com/vadimsZinatulins/Game-Boilerplate-Generator.git
@@ -21,7 +20,7 @@ The second command will build the project inside build.
 
 Every time you want a fresh start of this project, just delete the `build/` directory and run those `cmake` commands again.
 
-### Optional
+## Optional
 For convenience, you can install the project in your system, this will allow you to use the project from anywhere (or you can setup [`env variables`](https://en.wikipedia.org/wiki/Environment_variable) to point to the executable).
 
 For this, you need to build the project in `release` configuration
