@@ -1,4 +1,4 @@
-# Game-Boilerplate-Generator wiki
+# Index
 - [Installation](https://github.com/vadimsZinatulins/Game-Boilerplate-Generator/wiki/Installation)
 - [Usage](https://github.com/vadimsZinatulins/Game-Boilerplate-Generator/wiki/Usage)
 - [Generated Project]()
