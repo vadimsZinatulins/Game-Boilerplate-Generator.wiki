@@ -17,3 +17,4 @@ In order to generate your project with Vulkan support, you can use the following
 ```bash
 path/to/build/gbgen --name MyGame --with-vulkan
 ```
+⚠️Note that vulkan support is still under development
