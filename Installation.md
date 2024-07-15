@@ -33,3 +33,5 @@ And then you can install it:
 # In Linux you'll have to run it with `sudo`
 cmake --install build/
 ```
+# Next step
+How to [use](https://github.com/vadimsZinatulins/Game-Boilerplate-Generator/wiki/Usage) it.
