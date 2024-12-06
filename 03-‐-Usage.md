@@ -10,10 +10,15 @@ You can list all accepted arguments with `--help`
 path/to/build/gbgen --help
 ```
 # Extensions
-You can generate the game with some extra supports
-## Vulkan
-In order to generate your project with Vulkan support, you can use the following argument:
+You can generate the project with some extra supports
+## SDL3-Image
+In order to generate your project with SDL3-Image support, you can use the following argument:
 ```bash
-path/to/build/gbgen --name MyGame --with-vulkan
+path/to/build/gbgen --name MyGame --with-sdl-image
 ```
-⚠️Note that vulkan support is still under development
+## Math library
+This is a custom math library. It is very basic and contains the most used functionalities in game development. Here is how you can generate the project with math support:
+```bash
+path/to/build/gbgen --name MyGame --with-math
+```
+⚠️Note that math library support is still under development. So expect some functionalities to be missing.
